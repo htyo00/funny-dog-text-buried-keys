@@ -1,4 +1,4 @@
-"""Write one funny text message from a dog to its owner."""
+"""Write one funny text message from a dog to its owner. QC rechecked."""
 
 import os
 
