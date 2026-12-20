@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+/output/
+output/
+out/
+out2/
+entry.txt
+.DS_Store
